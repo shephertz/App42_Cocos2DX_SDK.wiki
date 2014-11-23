@@ -97,7 +97,7 @@ LOCAL_SRC_FILES := hellocpp/main.cpp \
                    ../../App42/UserService/UserService.cpp
 ```
 
-Add App42 source file folder so they can be detected by Compiler. By Example :
+Add App42 source file folder so they can be detected by Compiler. For Example :
 
 ```
 LOCAL_C_INCLUDES := $(LOCAL_PATH)/../../Classes \
