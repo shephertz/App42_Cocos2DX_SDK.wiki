@@ -97,6 +97,29 @@ LOCAL_SRC_FILES := hellocpp/main.cpp \
                    ../../App42/UserService/UserService.cpp
 ```
 
+Add App42 source file folder so they can be detected by Compiler. By Example :
+
+```
+LOCAL_C_INCLUDES := $(LOCAL_PATH)/../../Classes \
+                    $(LOCAL_PATH)/../../App42/App42HTTP \
+                    $(LOCAL_PATH)/../../App42/AvatarService \
+                    $(LOCAL_PATH)/../../App42/BuddyService \
+                    $(LOCAL_PATH)/../../App42/cJSON \
+                    $(LOCAL_PATH)/../../App42/Common \
+                    $(LOCAL_PATH)/../../App42/Crypto \
+                    $(LOCAL_PATH)/../../App42/CustomCodeService \
+                    $(LOCAL_PATH)/../../App42/EmailService \
+                    $(LOCAL_PATH)/../../App42/GameService \
+                    $(LOCAL_PATH)/../../App42/PushNotificationService \
+                    $(LOCAL_PATH)/../../App42/SessionService \
+                    $(LOCAL_PATH)/../../App42/SocialService \
+                    $(LOCAL_PATH)/../../App42/StorageService \
+                    $(LOCAL_PATH)/../../App42/TimerService \
+                    $(LOCAL_PATH)/../../App42/UploadService \
+                    $(LOCAL_PATH)/../../App42/UserService \
+                    $(LOCAL_PATH)/../../App42/Util
+```
+
 App42_Cocos2dX_SDK uses cURL to make http requests, so you need to add path for cURL libs that comes with the cocos2dx sdk. To do so, add the following statements to the Android.mk file:
 
 ```
