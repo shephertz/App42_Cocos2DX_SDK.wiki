@@ -120,20 +120,9 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/../../Classes \
                     $(LOCAL_PATH)/../../App42/Util
 ```
 
-App42_Cocos2dX_SDK uses cURL to make http requests, so you need to add path for cURL libs that comes with the cocos2dx sdk. To do so, add the following statements to the Android.mk file:
-
-```
-LOCAL_WHOLE_STATIC_LIBRARIES += cocos_curl_static
-```
-
-You also need to add include path for cURL as follows:
-```
-include $(BUILD_SHARED_LIBRARY)
-$(call import-module,curl/prebuilt/android)
-```
 * Build the native code
 
-* Add the following to your manifest file
+* Add the following to your manifest file if not added already
 
 ```
 <uses-permission android:name="android.permission.INTERNET" />
