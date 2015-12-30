@@ -38,6 +38,8 @@ __The Header Search path should look like this__
 ![App42 Cocos2dx iOS](https://raw.githubusercontent.com/shephertz/AppWarpDeveloper/master/Cocos2dX/68747470733a2f2f646c2e64726f70626f7875736572636f6e74656e742e636f6d2f752f36313038343335302f616e64726f69645f636f636f733264782e706e67.png)
 
 * Edit proj.android\jni\Android.mk file
+* Add $(call import-module,curl/prebuilt/android) to Android.mk file if you are using cocos V3.X or above for enabling cURL support.
+
 
 Add App42 source file paths so that they can be built. For example:
 
@@ -94,7 +96,9 @@ LOCAL_SRC_FILES := hellocpp/main.cpp \
                    ../../App42/UploadService/App42UploadResponse.cpp \
                    ../../App42/UploadService/UploadService.cpp \
                    ../../App42/UserService/App42UserResponse.cpp \
-                   ../../App42/UserService/UserService.cpp
+                   ../../App42/UserService/UserService.cpp \
+                   ../../App42/GeoService/GeoService.cpp \
+                   ../../App42/GeoService/App42GeoResponse.cpp
 ```
 
 Add App42 source file folder so they can be detected by Compiler. For Example :
@@ -117,7 +121,8 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/../../Classes \
                     $(LOCAL_PATH)/../../App42/TimerService \
                     $(LOCAL_PATH)/../../App42/UploadService \
                     $(LOCAL_PATH)/../../App42/UserService \
-                    $(LOCAL_PATH)/../../App42/Util
+                    $(LOCAL_PATH)/../../App42/Util \
+                    $(LOCAL_PATH)/../../App42/GeoService
 ```
 
 * Build the native code
