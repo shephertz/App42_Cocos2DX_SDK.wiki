@@ -24,7 +24,7 @@
 
 __The Header Search path should look like this__
 
-![App42 Cocos2dx iOS](https://raw.githubusercontent.com/shephertz/AppWarpDeveloper/master/Cocos2dX/SetCurlPath.png)
+![App42 Cocos2dx iOS](https://github.com/shephertz/AppWarpDeveloper/blob/master/App42/HeaderSearchPath.png?raw=true)
 
 You also need to add library search path as follows:
 
